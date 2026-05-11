@@ -1,0 +1,27 @@
+.modal{
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  min-width: 100vw;
+  background-color: rgba(0, 0, 0, 0.477);
+  position: absolute;
+  top:100;
+  // transform: translate(-50%,-50%);
+}
+.popup{
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  gap: 0.5rem;
+}
+.heading{
+  text-align: center;
+   border: 1px thin black;
+}
+.buttondiv{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.2rem;
+}

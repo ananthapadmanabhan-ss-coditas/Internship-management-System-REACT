@@ -1,0 +1,12 @@
+.table {
+  width: 100%;             
+  // border-collapse: collapse; 
+  table-layout: fixed;      
+  margin-top: 20px;
+
+  th, td {
+    padding: 1rem;
+    text-align: center;        
+    border-bottom: 1px solid #eee;
+  }
+}
